@@ -71,7 +71,7 @@
 - **Direction.** The aim is to maintain a steady Korean-language reference point for reading the Bitcoin market, adding indicator explanations over time and keeping methods and sources public. SIGNINE starts in the **Lab** lifecycle tier under MIP-1; promotion to Beta will be considered once a second maintainer with deployment and recovery rights is designated and operations are stable. Any tier change will be reported in the MIP-1 monthly review.
 - All SIGNINE content is for information only and is not investment advice. Crypto-assets are volatile and can lose value. Contact: signine@moss.land.
 
-작성 방식: **AI 보조 · 발행 전 사람 검토 예정** · 영문 요약 **AI 번역 · 발행 전 사람 검토 예정** · [AI 생성 콘텐츠 표시 정책 v1.0](./2026-09-16_ai-content-labelling-policy.md) / Authoring: **AI-assisted · human review pending before publication** · English summary **AI-translated · human review pending before publication** · [AI-Generated Content Labelling Policy v1.0](./2026-09-16_ai-content-labelling-policy.md)
+작성 방식: **AI 보조 · 사람 검토** · 영문 요약 **AI 번역 · 사람 검토** · [AI 생성 콘텐츠 표시 정책 v1.0](./2026-09-16_ai-content-labelling-policy.md) / Authoring: **AI-assisted · human-reviewed** · English summary **AI-translated · human-reviewed** · [AI-Generated Content Labelling Policy v1.0](./2026-09-16_ai-content-labelling-policy.md)
 
 **모스랜드**
 **Mossland**

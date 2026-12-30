@@ -23,6 +23,7 @@ VR·AR·NFT 기반 엔터테인먼트 서비스로 쌓아 온 실사용 경험�
 - [Disclosure Tracking (공시 예고 관리 목록)](disclosures/TRACKING.md)
 
 ## Disclosure
+- December 28, 2026 [MIP-1 Lifecycle Monthly Review — December 2026](disclosures/2026/2026-12-28_lifecycle-monthly-review.md)
 - December 3, 2026 [Mossland Research Center Opens SIGNINE, a Free Bitcoin Market Indicator Service](disclosures/2026/2026-12-03_signine-launch.md)
 - November 25, 2026 [MIP-1 Lifecycle Monthly Review — November 2026](disclosures/2026/2026-11-25_lifecycle-monthly-review.md)
 - November 16, 2026 [MOC Activation Season 1 (90-Day Pilot) — Final Report with Evidence (season ended November 5, report prepared November 16)](disclosures/2026/2026-11-16_moc-activation-season1-final-report.md)
@@ -86,6 +87,7 @@ VR·AR·NFT 기반 엔터테인먼트 서비스로 쌓아 온 실사용 경험�
 - February 5, 2020 [Mossland, The Hunters 'iF Design Award Winner](https://web.archive.org/web/20240401043204/http://s3.ap-northeast-2.amazonaws.com/dunamuplatform-druid-disclosure-coolprod/disclosure-160_MOC_01.pdf)
 
 Korean
+- 2026년 12월 28일 [MIP-1 생명주기 월 1회 검토 결과 — 2026년 12월](disclosures/2026/2026-12-28_lifecycle-monthly-review.md)
 - 2026년 12월 3일 [모스랜드 리서치센터, 무료 비트코인 시장 지표 서비스 「시그나인(SIGNINE)」 공개](disclosures/2026/2026-12-03_signine-launch.md)
 - 2026년 11월 25일 [MIP-1 생명주기 월 1회 검토 결과 — 2026년 11월](disclosures/2026/2026-11-25_lifecycle-monthly-review.md)
 - 2026년 11월 16일 [MOC Activation Season 1 (90일 파일럿) — 최종 보고 (11월 5일 시즌 종료·11월 16일 작성·증빙 포함)](disclosures/2026/2026-11-16_moc-activation-season1-final-report.md)
